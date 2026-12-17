@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Battleship.App/Battleship.App.csproj" />
+  <Project Path="Battleship.Check/Battleship.Check.csproj" />
+  <Project Path="Battleship.Model/Battleship.Model.csproj" />
+  <Project Path="Battleship.Network/Battleship.Network.csproj" />
+</Solution>
